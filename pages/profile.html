@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Profile - SpiritualPath</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="bg-light">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+                <div class="brand-icon">
+                    <i class="fas fa-praying-hands"></i>
+                </div>
+                <strong class="brand-text">SpiritualPath</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="devotional.html">Devotional</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#community">Community</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#prayer-room">Prayer Room</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center active" href="#" id="userDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false" style="cursor: pointer;">
+                            <img src="https://ui-avatars.com/api/?name=Sarah+O&background=4F46E5&color=fff"
+                                class="user-avatar me-2" alt="User" id="userAvatar">
+                            <span id="userName">Sarah</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                            <li><a class="dropdown-item active" href="profile.html"><i
+                                        class="fas fa-user me-2"></i>Profile</a></li>
+                            <li><a class="dropdown-item" href="#settings"><i class="fas fa-cog me-2"></i>Settings</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-danger" href="#" id="logoutBtn">
+                                    <i class="fas fa-sign-out-alt me-2"></i>Sign Out
+                                </a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container py-5">
+        <!-- Profile Header -->
+        <div class="card border-0 shadow-sm mb-4 animate__animated animate__fadeInDown">
+            <div class="card-body p-4">
+                <div class="row align-items-center">
+                    <div class="col-auto">
+                        <img src="https://ui-avatars.com/api/?name=Sarah+O&background=4F46E5&color=fff&size=120"
+                            class="rounded-circle" alt="Profile" id="profileAvatar"
+                            style="width: 120px; height: 120px;">
+                    </div>
+                    <div class="col">
+                        <h2 class="mb-2" id="profileName">Sarah Ojo</h2>
+                        <p class="text-muted mb-3" id="profileEmail">sarah.ojo@email.com</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <div class="badge bg-primary bg-opacity-10 text-primary px-3 py-2">
+                                <i class="fas fa-fire text-warning me-2"></i>
+                                <strong id="profileStreak">12</strong> Day Streak
+                            </div>
+                            <div class="badge bg-success bg-opacity-10 text-success px-3 py-2">
+                                <i class="fas fa-check-circle me-2"></i>
+                                <strong id="profilePaths">3</strong> Paths Completed
+                            </div>
+                            <div class="badge bg-info bg-opacity-10 text-info px-3 py-2">
+                                <i class="fas fa-calendar me-2"></i>
+                                Joined <strong id="profileJoined">Nov 2024</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <button class="btn btn-outline-primary" data-bs-toggle="modal"
+                            data-bs-target="#editProfileModal">
+                            <i class="fas fa-edit me-2"></i>Edit Profile
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Left Column -->
+            <div class="col-lg-8">
+                <!-- Recent Activity -->
+                <div class="card border-0 shadow-sm mb-4 animate__animated animate__fadeInUp">
+                    <div class="card-body p-4">
+                        <h4 class="mb-4"><i class="fas fa-history text-primary me-2"></i>Recent Activity</h4>
+                        <div class="list-group list-group-flush" id="activityList">
+                            <div class="list-group-item d-flex align-items-start gap-3 border-0 px-0">
+                                <div class="badge bg-success rounded-circle"
+                                    style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1">Completed "Finding Peace in God's Presence"</h6>
+                                    <small class="text-muted">Today at 7:30 AM</small>
+                                </div>
+                            </div>
+                            <div class="list-group-item d-flex align-items-start gap-3 border-0 px-0">
+                                <div class="badge bg-warning rounded-circle"
+                                    style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                                    <i class="fas fa-praying-hands"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1">Submitted a prayer request</h6>
+                                    <small class="text-muted">Yesterday at 9:15 PM</small>
+                                </div>
+                            </div>
+                            <div class="list-group-item d-flex align-items-start gap-3 border-0 px-0">
+                                <div class="badge bg-info rounded-circle"
+                                    style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                                    <i class="fas fa-user-friends"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1">Connected with mentor Pastor James</h6>
+                                    <small class="text-muted">2 days ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Growth Paths Progress -->
+                <div class="card border-0 shadow-sm animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="card-body p-4">
+                        <h4 class="mb-4"><i class="fas fa-chart-line text-success me-2"></i>My Growth Paths</h4>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Building a Prayer Life</span>
+                                <span class="text-muted">3/8 lessons</span>
+                            </div>
+                            <div class="progress" style="height: 10px;">
+                                <div class="progress-bar bg-gradient"
+                                    style="width: 37.5%; background: linear-gradient(90deg, #667eea, #764ba2);"></div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Understanding Scripture</span>
+                                <span class="badge bg-success">Completed</span>
+                            </div>
+                            <div class="progress" style="height: 10px;">
+                                <div class="progress-bar bg-success" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Faith in Action</span>
+                                <span class="badge bg-success">Completed</span>
+                            </div>
+                            <div class="progress" style="height: 10px;">
+                                <div class="progress-bar bg-success" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Living with Purpose</span>
+                                <span class="badge bg-success">Completed</span>
+                            </div>
+                            <div class="progress" style="height: 10px;">
+                                <div class="progress-bar bg-success" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="col-lg-4">
+                <!-- Stats Card -->
+                <div class="card border-0 shadow-sm mb-4 animate__animated animate__fadeInRight">
+                    <div class="card-body p-4 text-center">
+                        <h5 class="mb-4">My Statistics</h5>
+                        <div class="mb-4">
+                            <div class="display-4 text-primary mb-2">12</div>
+                            <div class="text-muted">Current Streak</div>
+                        </div>
+                        <hr>
+                        <div class="row g-3 text-center">
+                            <div class="col-6">
+                                <div class="h3 mb-1">24</div>
+                                <small class="text-muted">Devotionals Read</small>
+                            </div>
+                            <div class="col-6">
+                                <div class="h3 mb-1">3</div>
+                                <small class="text-muted">Paths Done</small>
+                            </div>
+                            <div class="col-6">
+                                <div class="h3 mb-1">18</div>
+                                <small class="text-muted">Prayers Shared</small>
+                            </div>
+                            <div class="col-6">
+                                <div class="h3 mb-1">45</div>
+                                <small class="text-muted">Community Actions</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements Card -->
+                <div class="card border-0 shadow-sm animate__animated animate__fadeInRight"
+                    style="animation-delay: 0.2s;">
+                    <div class="card-body p-4">
+                        <h5 class="mb-4">Achievements</h5>
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <div class="badge bg-warning rounded-circle"
+                                style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; font-size: 24px;">
+                                🔥
+                            </div>
+                            <div>
+                                <h6 class="mb-0">Week Warrior</h6>
+                                <small class="text-muted">7-day streak achieved</small>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <div class="badge bg-success rounded-circle"
+                                style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; font-size: 24px;">
+                                ✅
+                            </div>
+                            <div>
+                                <h6 class="mb-0">Path Completer</h6>
+                                <small class="text-muted">Finished 3 growth paths</small>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="badge bg-primary rounded-circle"
+                                style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; font-size: 24px;">
+                                🙏
+                            </div>
+                            <div>
+                                <h6 class="mb-0">Prayer Partner</h6>
+                                <small class="text-muted">Prayed for 10+ requests</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal fade" id="editProfileModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">Edit Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="editProfileForm">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="editName" value="Sarah Ojo">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="editEmail" value="sarah.ojo@email.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Phone</label>
+                            <input type="tel" class="form-control" id="editPhone" placeholder="+234 xxx xxx xxxx">
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Save Changes</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/auth.js"></script>
+    <script>
+        // Load user profile
+        const user = JSON.parse(localStorage.getItem('spiritualPathUser'));
+        if (user) {
+            document.getElementById('profileName').textContent = user.name || 'User';
+            document.getElementById('profileEmail').textContent = user.email || '';
+            document.getElementById('profileStreak').textContent = user.streak || 0;
+            document.getElementById('profilePaths').textContent = user.pathsCompleted || 0;
+
+            if (user.joinedDate) {
+                const joinDate = new Date(user.joinedDate);
+                document.getElementById('profileJoined').textContent = joinDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+            }
+
+            // Update avatars
+            const avatarUrl = `https://ui-avatars.com/api/?name=${encodeURIComponent(user.name)}&background=4F46E5&color=fff&size=120`;
+            document.getElementById('profileAvatar').src = avatarUrl;
+        }
+
+        // Edit profile form
+        document.getElementById('editProfileForm')?.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const user = JSON.parse(localStorage.getItem('spiritualPathUser'));
+            user.name = document.getElementById('editName').value;
+            user.email = document.getElementById('editEmail').value;
+            user.phone = document.getElementById('editPhone').value;
+
+            localStorage.setItem('spiritualPathUser', JSON.stringify(user));
+
+            bootstrap.Modal.getInstance(document.getElementById('editProfileModal')).hide();
+            location.reload();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+{
+  "city": "Ogbomoso",
+  "community": "Ogbomoso Faith Community",
+  "user": {
+    "name": "Sarah",
+    "streak": 12,
+    "pathsCompleted": 3,
+    "avatar": "https://ui-avatars.com/api/?name=Sarah+O&background=4F46E5&color=fff"
+  },
+  "todaysDevotional": {
+    "date": "November 19, 2024",
+    "title": "Finding Peace in God's Presence",
+    "verse": "\"Be still, and know that I am God; I will be exalted among the nations, I will be exalted in the earth.\" - Psalm 46:10",
+    "content": "In our busy world in Ogbomoso, taking time to be still before God allows us to remember His sovereignty and find the peace that surpasses all understanding. When we pause to acknowledge His presence, we gain strength for the day ahead and wisdom for every decision. This practice of stillness isn't about inactivity—it's about creating space to hear God's voice above the noise of daily life. As we gather in our community, let us encourage one another to seek these moments of divine peace."
+  },
+  "currentPath": {
+    "id": 1,
+    "title": "Building a Prayer Life",
+    "description": "Learn the foundations of meaningful prayer and develop a consistent practice that deepens your relationship with God in Ogbomoso faith community.",
+    "completed": 3,
+    "total": 8,
+    "nextLesson": "Types of Prayer",
+    "icon": "fa-heart",
+    "color": "success"
+  },
+  "communityActivity": [
+    {
+      "user": "Michael A",
+      "action": "shared a prayer request in",
+      "target": "Prayer Circle",
+      "time": "2 minutes ago",
+      "color": "10B981"
+    },
+    {
+      "user": "Emma B",
+      "action": "completed the",
+      "target": "Faith Basics",
+      "time": "1 hour ago",
+      "color": "F59E0B"
+    },
+    {
+      "user": "David O",
+      "action": "started a new discussion in",
+      "target": "Bible Study",
+      "time": "3 hours ago",
+      "color": "3B82F6"
+    }
+  ],
+  "prayerRequests": [
+    {
+      "id": 1,
+      "text": "Please pray for healing for my grandmother who is in the hospital.",
+      "author": "Anonymous",
+      "anonymous": true,
+      "time": "2 hours ago",
+      "prayCount": 12,
+      "category": "healing"
+    },
+    {
+      "id": 2,
+      "text": "Seeking wisdom for an important life decision.",
+      "author": "Anonymous",
+      "anonymous": true,
+      "time": "5 hours ago",
+      "prayCount": 8,
+      "category": "guidance"
+    }
+  ],
+  "upcomingSessions": [
+    {
+      "id": 1,
+      "type": "mentor",
+      "title": "Mentor Session",
+      "subtitle": "with Pastor James",
+      "date": "Tomorrow",
+      "time": "7:00 PM",
+      "icon": "fa-user-tie",
+      "iconColor": "blue"
+    },
+    {
+      "id": 2,
+      "type": "group",
+      "title": "Small Group",
+      "subtitle": "New Believers Circle",
+      "date": "Friday",
+      "time": "8:00 PM",
+      "icon": "fa-users",
+      "iconColor": "yellow"
+    }
+  ]
+}

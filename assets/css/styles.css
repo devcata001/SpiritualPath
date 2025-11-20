@@ -1,0 +1,624 @@
+/* SpiritualPath Custom Styles */
+:root {
+    --primary: #4F46E5;
+    --primary-dark: #4338CA;
+    --secondary: #6366F1;
+    --success: #10B981;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+    --light: #F9FAFB;
+    --dark: #1F2937;
+    --text-muted: #6B7280;
+}
+
+* {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #F3F4F6;
+}
+
+/* Navbar Styles */
+.navbar {
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.brand-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+}
+
+.brand-text {
+    color: #1F2937;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.nav-link {
+    color: #6B7280 !important;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary) !important;
+}
+
+.notification-icon {
+    position: relative;
+    width: 36px;
+    height: 36px;
+    background: #F3F4F6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.notification-icon:hover {
+    background: #E5E7EB;
+}
+
+.notification-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 8px;
+    height: 8px;
+    background: #EF4444;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid #E5E7EB;
+    transition: border-color 0.3s;
+}
+
+.user-avatar:hover {
+    border-color: var(--primary);
+}
+
+/* Hero Card */
+.hero-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    padding: 40px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+}
+
+.hero-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    opacity: 0.95;
+    margin-bottom: 24px;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 32px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Section Cards */
+.section-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0;
+}
+
+.date-badge {
+    background: #F3F4F6;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #6B7280;
+    font-weight: 500;
+}
+
+/* Devotional Card */
+.devotional-card {
+    background: #F9FAFB;
+    border-radius: 12px;
+    padding: 24px;
+    border-left: 4px solid var(--primary);
+}
+
+.devotional-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 12px;
+}
+
+.devotional-verse {
+    font-style: italic;
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 16px;
+    font-size: 15px;
+}
+
+.devotional-content {
+    color: #4B5563;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.devotional-actions {
+    display: flex;
+    gap: 12px;
+}
+
+/* Quick Action Cards */
+.quick-action-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+    height: 100%;
+}
+
+.quick-action-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.prayer-card:hover {
+    border-color: #FCD34D;
+    background: #FFFBEB;
+}
+
+.mentor-card:hover {
+    border-color: #60A5FA;
+    background: #EFF6FF;
+}
+
+.growth-card:hover {
+    border-color: #C084FC;
+    background: #FAF5FF;
+}
+
+.action-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.action-icon.yellow {
+    background: #FEF3C7;
+    color: #F59E0B;
+}
+
+.action-icon.blue {
+    background: #DBEAFE;
+    color: #3B82F6;
+}
+
+.action-icon.purple {
+    background: #EDE9FE;
+    color: #8B5CF6;
+}
+
+.action-content h5 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 4px;
+}
+
+.action-content p {
+    font-size: 13px;
+    color: #6B7280;
+    margin: 0;
+}
+
+/* Growth Path Card */
+.growth-path-card {
+    background: #F9FAFB;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.path-icon {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.path-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 8px;
+}
+
+.path-description {
+    color: #6B7280;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.progress-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #6B7280;
+}
+
+.spiritual-progress .progress-bar {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.progress-text {
+    font-size: 13px;
+    color: #6B7280;
+    font-weight: 500;
+}
+
+/* Activity List */
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.activity-item {
+    display: flex;
+    gap: 12px;
+}
+
+.activity-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.activity-content {
+    flex-grow: 1;
+}
+
+.activity-text {
+    font-size: 14px;
+    color: #4B5563;
+    margin: 0 0 4px 0;
+    line-height: 1.5;
+}
+
+.activity-text strong {
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.activity-link {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.activity-time {
+    font-size: 12px;
+    color: #9CA3AF;
+}
+
+.view-all-link,
+.add-link {
+    font-size: 14px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.view-all-link:hover,
+.add-link:hover {
+    color: var(--primary-dark);
+}
+
+/* Request List */
+.request-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.request-item {
+    background: #F9FAFB;
+    border-radius: 10px;
+    padding: 16px;
+    border-left: 3px solid var(--primary);
+}
+
+.request-text {
+    font-size: 14px;
+    color: #4B5563;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.request-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: #9CA3AF;
+}
+
+.request-author {
+    font-weight: 500;
+}
+
+.request-support {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: auto;
+    color: var(--primary);
+    font-weight: 500;
+}
+
+/* Session List */
+.session-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.session-item {
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    gap: 16px;
+    transition: all 0.3s;
+}
+
+.session-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-color: var(--primary);
+}
+
+.session-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.session-icon.blue {
+    background: #DBEAFE;
+    color: #3B82F6;
+}
+
+.session-icon.yellow {
+    background: #FEF3C7;
+    color: #F59E0B;
+}
+
+.session-content {
+    flex-grow: 1;
+}
+
+.session-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 2px;
+}
+
+.session-subtitle {
+    font-size: 13px;
+    color: #6B7280;
+    margin-bottom: 8px;
+}
+
+.session-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.session-time {
+    font-size: 12px;
+    color: #9CA3AF;
+}
+
+.session-join {
+    font-size: 13px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.session-join:hover {
+    color: var(--primary-dark);
+}
+
+/* Footer */
+.footer-section {
+    background: white;
+    border-top: 1px solid #E5E7EB;
+}
+
+.brand-icon-small {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.btn-outline-secondary {
+    color: #6B7280;
+    border-color: #D1D5DB;
+    font-weight: 500;
+}
+
+.btn-outline-secondary:hover {
+    background: #F3F4F6;
+    border-color: #9CA3AF;
+    color: #4B5563;
+}
+
+/* Navbar Mobile Fix */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 1rem 0;
+        background: white;
+        border-top: 1px solid #E5E7EB;
+        margin-top: 0.5rem;
+    }
+
+    .navbar-nav {
+        gap: 0 !important;
+    }
+
+    .navbar-nav .nav-item {
+        padding: 0.5rem 0;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 0.5rem 1rem !important;
+    }
+
+    .dropdown-menu {
+        position: static !important;
+        transform: none !important;
+        border: none;
+        box-shadow: none;
+        padding-left: 1rem;
+        margin-top: 0.5rem;
+    }
+
+    .user-avatar {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Dropdown hover fix for desktop */
+@media (min-width: 992px) {
+
+    /* Prevent Bootstrap default behavior */
+    .navbar-nav .dropdown-menu {
+        display: none;
+        position: absolute;
+        margin-top: 0.125rem;
+        border-top: 2px solid var(--primary);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Show dropdown on hover - this won't flicker */
+    .navbar-nav .dropdown:hover>.dropdown-menu,
+    .navbar-nav .dropdown-menu:hover {
+        display: block !important;
+    }
+
+    /* Keep parent highlighted when menu is open */
+    .navbar-nav .dropdown:hover>.dropdown-toggle {
+        color: var(--primary) !important;
+    }
+
+    /* Smooth appearance */
+    .navbar-nav .dropdown-menu {
+        animation: fadeIn 0.15s ease-in;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .hero-card {
+        padding: 24px;
+    }
+
+    .hero-title {
+        font-size: 24px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+}

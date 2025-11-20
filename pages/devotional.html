@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Today's Devotional - SpiritualPath</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <style>
+        .devotional-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0 40px;
+        }
+
+        .devotional-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .verse-card {
+            background: #F9FAFB;
+            border-left: 4px solid #4F46E5;
+            padding: 24px;
+            border-radius: 12px;
+            margin: 32px 0;
+            font-size: 18px;
+            font-style: italic;
+            color: #4F46E5;
+            line-height: 1.8;
+        }
+
+        .reflection-section {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin: 32px 0;
+        }
+
+        .prayer-prompt {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            padding: 32px;
+            border-radius: 16px;
+            margin: 32px 0;
+        }
+
+        .audio-player {
+            background: #F9FAFB;
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .related-card {
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .related-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+                <div class="brand-icon">
+                    <i class="fas fa-praying-hands"></i>
+                </div>
+                <strong class="brand-text">SpiritualPath</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="devotional.html">Devotional</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#community">Community</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#prayer-room">Prayer Room</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" id="userDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false" style="cursor: pointer;">
+                            <img src="https://ui-avatars.com/api/?name=Sarah+O&background=4F46E5&color=fff"
+                                class="user-avatar me-2" alt="User" id="userAvatar">
+                            <span id="userName">Sarah</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                            <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user me-2"></i>Profile</a>
+                            </li>
+                            <li><a class="dropdown-item" href="#settings"><i class="fas fa-cog me-2"></i>Settings</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-danger" href="#" id="logoutBtn">
+                                    <i class="fas fa-sign-out-alt me-2"></i>Sign Out
+                                </a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="devotional-hero">
+        <div class="container">
+            <div class="text-center">
+                <div class="badge bg-white bg-opacity-25 text-white mb-3 px-3 py-2">
+                    <i class="far fa-calendar me-2"></i><span id="currentDate">November 19, 2024</span>
+                </div>
+                <h1 class="display-4 fw-bold mb-3 animate__animated animate__fadeInDown">Finding Peace in God's Presence
+                </h1>
+                <p class="lead mb-4 animate__animated animate__fadeIn" style="animation-delay: 0.2s;">
+                    A reflection on stillness and divine sovereignty
+                </p>
+                <div class="d-flex justify-content-center gap-3 animate__animated animate__fadeInUp"
+                    style="animation-delay: 0.4s;">
+                    <button class="btn btn-light btn-lg" id="playAudio">
+                        <i class="fas fa-play me-2"></i>Listen to Audio
+                    </button>
+                    <button class="btn btn-outline-light btn-lg" id="shareBtn">
+                        <i class="fas fa-share-alt me-2"></i>Share
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="py-5">
+        <div class="container devotional-content">
+            <!-- Audio Player -->
+            <div class="audio-player d-none" id="audioPlayer">
+                <button class="btn btn-primary rounded-circle" id="audioPlayBtn">
+                    <i class="fas fa-play"></i>
+                </button>
+                <div class="flex-grow-1">
+                    <div class="progress" style="height: 6px;">
+                        <div class="progress-bar" role="progressbar" style="width: 0%"></div>
+                    </div>
+                    <div class="d-flex justify-content-between mt-1">
+                        <small class="text-muted">0:00</small>
+                        <small class="text-muted">5:42</small>
+                    </div>
+                </div>
+                <div class="d-flex gap-2">
+                    <button class="btn btn-sm btn-outline-secondary rounded-circle">
+                        <i class="fas fa-volume-up"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Scripture Verse -->
+            <div class="verse-card animate__animated animate__fadeInUp">
+                <i class="fas fa-quote-left text-primary mb-3" style="font-size: 24px;"></i>
+                <p class="mb-0" id="verseText">
+                    "Be still, and know that I am God; I will be exalted among the nations,
+                    I will be exalted in the earth."
+                </p>
+                <div class="text-end mt-3">
+                    <strong>- Psalm 46:10</strong>
+                </div>
+            </div>
+
+            <!-- Main Reflection -->
+            <div class="reflection-section animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                <h3 class="mb-4"><i class="fas fa-heart text-danger me-2"></i>Today's Reflection</h3>
+                <div class="content" id="devotionalContent">
+                    <p class="lead">
+                        In our busy world in Ogbomoso, taking time to be still before God allows us to remember
+                        His sovereignty and find the peace that surpasses all understanding.
+                    </p>
+
+                    <p>
+                        When we pause to acknowledge His presence, we gain strength for the day ahead and wisdom
+                        for every decision. This practice of stillness isn't about inactivity—it's about creating
+                        space to hear God's voice above the noise of daily life.
+                    </p>
+
+                    <p>
+                        In the midst of our challenges, uncertainties, and busy schedules, we often forget to simply
+                        stop and recognize who God is. The command to "be still" is not a suggestion but a divine
+                        invitation to experience His peace and power.
+                    </p>
+
+                    <h4 class="mt-5 mb-3">Three Ways to Practice Stillness Today:</h4>
+                    <ol>
+                        <li class="mb-3">
+                            <strong>Create Sacred Moments:</strong> Set aside 10 minutes in the morning and evening
+                            for quiet prayer and meditation on God's Word.
+                        </li>
+                        <li class="mb-3">
+                            <strong>Breathe Prayers:</strong> Throughout your day, take deep breaths and silently
+                            pray, "God, You are in control. I trust You."
+                        </li>
+                        <li class="mb-3">
+                            <strong>Digital Detox:</strong> Turn off notifications for an hour and spend that time
+                            in God's presence through reading Scripture or worship music.
+                        </li>
+                    </ol>
+
+                    <p class="mt-4">
+                        As we gather in our Ogbomoso community, let us encourage one another to seek these moments
+                        of divine peace. When we are still before God, we discover that He is already working on
+                        our behalf, and His plans far exceed our understanding.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Prayer Prompt -->
+            <div class="prayer-prompt animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+                <h4 class="mb-3"><i class="fas fa-praying-hands text-primary me-2"></i>Prayer for Today</h4>
+                <p class="fst-italic mb-4">
+                    "Heavenly Father, teach me to be still in Your presence. In the midst of my busy day,
+                    help me to pause and remember that You are God. Give me the wisdom to trust Your sovereignty
+                    and the peace that comes from knowing You are in control. Let my heart find rest in You alone.
+                    In Jesus' name, Amen."
+                </p>
+                <button class="btn btn-primary" onclick="sharePrayer()">
+                    <i class="fas fa-share-alt me-2"></i>Share This Prayer
+                </button>
+            </div>
+
+            <!-- Discussion Questions -->
+            <div class="reflection-section animate__animated animate__fadeInUp" style="animation-delay: 0.6s;">
+                <h4 class="mb-4"><i class="fas fa-comments text-warning me-2"></i>Discussion Questions</h4>
+                <div class="list-group list-group-flush">
+                    <div class="list-group-item">
+                        <strong>1.</strong> What makes it difficult for you to "be still" in your daily life?
+                    </div>
+                    <div class="list-group-item">
+                        <strong>2.</strong> How have you experienced God's peace during challenging times?
+                    </div>
+                    <div class="list-group-item">
+                        <strong>3.</strong> What practical steps can you take this week to create more stillness in your
+                        schedule?
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <button class="btn btn-outline-primary" onclick="joinDiscussion()">
+                        <i class="fab fa-whatsapp me-2"></i>Join Community Discussion
+                    </button>
+                </div>
+            </div>
+
+            <!-- Related Devotionals -->
+            <div class="mt-5">
+                <h4 class="mb-4">Related Devotionals</h4>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card related-card border-0 shadow-sm">
+                            <div class="card-body">
+                                <div class="badge bg-primary mb-2">Yesterday</div>
+                                <h5 class="card-title">Trusting God's Timing</h5>
+                                <p class="card-text text-muted small">Waiting on God's perfect plan...</p>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card related-card border-0 shadow-sm">
+                            <div class="card-body">
+                                <div class="badge bg-success mb-2">Popular</div>
+                                <h5 class="card-title">Power of Prayer</h5>
+                                <p class="card-text text-muted small">Discovering the strength in communion...</p>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card related-card border-0 shadow-sm">
+                            <div class="card-body">
+                                <div class="badge bg-warning mb-2">Series</div>
+                                <h5 class="card-title">Walking in Faith</h5>
+                                <p class="card-text text-muted small">Steps to a deeper relationship...</p>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Back to Dashboard -->
+            <div class="text-center mt-5 mb-4">
+                <a href="../index.html" class="btn btn-lg btn-outline-primary">
+                    <i class="fas fa-arrow-left me-2"></i>Back to Dashboard
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/devotional.js"></script>
+</body>
+
+</html>
